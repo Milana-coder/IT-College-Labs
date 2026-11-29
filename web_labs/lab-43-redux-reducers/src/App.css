@@ -1,0 +1,76 @@
+
+
+.item-list {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.item-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.item-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 12px auto;
+  padding: 12px 16px;
+  max-width: 400px;
+  background: #f1efff;
+  border-radius: 10px;
+  color: #45416b;
+}
+
+.item-list li button {
+  flex-shrink: 0;
+  padding: 9px 16px;
+  background: #a9c9f5;
+  color: #344b70;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.item-list li button:hover {
+  background: #8bb5ed;
+}
+
+/* Єдиний стиль кнопок */
+.app button {
+  padding: 10px 18px;
+  background: #a5bff5;
+  color: #243b70;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.app button:hover {
+  background: #849fe9;
+}
+
+/* Кнопка видалення */
+.item-list li button {
+  background: #b9cafa;
+  margin-left: 15px;
+}
+
+.item-list li button:hover {
+  background: #91afea;
+}
+
+/* Кнопка очищення */
+.item-list > button {
+  background: #b9a9ed;
+  color: white;
+  margin-top: 15px;
+}
+
+.item-list > button:hover {
+  background: #a28bdf;
+}
